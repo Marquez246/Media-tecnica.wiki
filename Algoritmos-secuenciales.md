@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmujeres360.org%2Factualidad%2Falgoritmos-el-motor-de-la-tecnologia%2F&psig=AOvVaw3CSNiFHprD219aT-tHosre&ust=1712411999093000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCODOqLKeq4UDFQAAAAAdAAAAABAE)
+![](https://mujeres360.org/wp-content/uploads/2021/09/algoritmos.jpeg)
