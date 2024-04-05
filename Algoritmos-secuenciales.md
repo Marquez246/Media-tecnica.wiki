@@ -7,5 +7,6 @@ recursivos.
 
 Ejercicio suma de dos numeros
 
-![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/43e4db05-5071-475c-be87-35b6c2bddcff)
+![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/981f6d82-4fb6-4b2c-954e-d9a4ce42a2eb)
+
 
