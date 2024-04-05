@@ -1,1 +1,5 @@
 ![](https://mujeres360.org/wp-content/uploads/2021/09/algoritmos.jpeg)
+
+Un algoritmo secuencial es un tipo de algoritmo en el que las instrucciones se ejecutan en secuencia, una tras otra, de manera lineal. Esto significa que cada instrucción se ejecuta después de la anterior, en el orden en que están escritas en el código. No hay bifurcaciones ni repeticiones condicionales en un algoritmo secuencial; simplemente sigue una secuencia de pasos predeterminados.
+
+Los algoritmos secuenciales son los más simples y comunes en la programación, y son la base de muchos programas y sistemas informáticos. Son fáciles de entender y de implementar, ya que siguen una estructura lineal y directa. Sin embargo, pueden volverse ineficientes para resolver problemas complejos que requieren decisiones condicionales o iteraciones. En tales casos, se utilizan otros tipos de algoritmos, como algoritmos iterativos o algoritmos recursivos.## 
