@@ -8,8 +8,16 @@ recursivos.
 Ejercicio suma de dos numeros
 
 ![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/981f6d82-4fb6-4b2c-954e-d9a4ce42a2eb)
+
 ![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/cc213501-42b1-44a1-8ba0-f40819758a1f)
+
+![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/7d928eb2-1486-4743-8550-2826f3a72fa1)
+
 ![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/caeb8934-7bca-4ae2-906a-dd26bcd4e344)
+
+![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/96b9c76a-13e6-4ed3-b9cb-0ec94363f357)
+
+
 
 
 
