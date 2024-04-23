@@ -17,6 +17,11 @@ Ejercicio suma de dos numeros
 
 ![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/96b9c76a-13e6-4ed3-b9cb-0ec94363f357)
 
+![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/c94ff4dd-183e-44f7-b037-c8aab78c00bc)
+
+![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/356a7274-4660-4823-870a-4835ee0e8b52)
+
+
 
 
 
