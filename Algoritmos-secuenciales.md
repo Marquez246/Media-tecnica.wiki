@@ -23,6 +23,9 @@ Ejercicio suma de dos numeros
 
 ![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/7e74ccd8-1e93-4400-884e-8cac644f904c)
 
+![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/f03586f5-d7c8-4f1e-a912-03b07e43c90f)
+
+![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/153f8f1d-4481-470d-b5b0-e27331b6fa00)
 
 
 
