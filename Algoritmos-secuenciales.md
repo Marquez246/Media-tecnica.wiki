@@ -21,6 +21,7 @@ Ejercicio suma de dos numeros
 
 ![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/356a7274-4660-4823-870a-4835ee0e8b52)
 
+![image](https://github.com/Marquez246/Media-tecnica/assets/105302497/7e74ccd8-1e93-4400-884e-8cac644f904c)
 
 
 
